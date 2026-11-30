@@ -99,7 +99,8 @@
   .receipt dd { margin: 0; font-size: 13px; }
   .receipt .ids { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--d-rule); }
   .receipt .ids dd { font-size: 12px; color: var(--d-soft); }
-  .stack { padding-bottom: 110px; }
+  .stack { padding-bottom: 0; }
+  .stack .receipt { position: relative; left: auto; right: auto; bottom: auto; margin: -16px -24px 0 44px; padding-top: 30px; }
   .proof { margin: 14px 0 0 44px; font-size: 13px; line-height: 1.5; color: var(--soft); }
   .proof a { color: inherit; }
   .badge { display: inline-flex; align-items: center; gap: 6px; }
@@ -266,7 +267,7 @@
     .stamp { right: -8px; top: -40px; width: 84px; height: 84px; }
     .receipt { left: 14px; right: 0; }
     .receipt .grid { grid-template-columns: 1fr 1fr; }
-    .stack { padding-bottom: 140px; }
+    .stack .receipt { margin: -16px 0 0 14px; }
     .proof { margin-left: 14px; }
     .sheet { padding: 22px 18px 20px; }
     .ledger div { grid-template-columns: 1fr; gap: 2px; }
