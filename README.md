@@ -8,7 +8,7 @@ tacita is a tari ootle template and command line tool for bounty and ambassador 
 
 > named after tacita, the roman goddess of silence. the amounts are never said, the total is always proven.
 >
-> built for the tari november mvp build contest. status: template published on mainnet; no campaign has been paid yet.
+> built for the tari november mvp build contest. status: template published on mainnet, and a first test round (one winner, 0.01 TARI, paid to my own address) was created and paid on mainnet on 30 nov 2026. no round with other people has been paid yet.
 
 ## on mainnet
 
@@ -16,6 +16,9 @@ tacita is a tari ootle template and command line tool for bounty and ambassador 
 |---|---|
 | template (`Campaign`) | `template_7d80993c271e39f70577f4a9f63c667d415cc64cafba4465d3b96d6607a5bc46` |
 | publish transaction | `ddae0f5144abfd1b31fc3e30668493bde513cfd0832bf60c15870d8e5170c69f` (accepted, 24 nov 2026, fee 2.891809 TARI) |
+| test round campaign | `component_a4e6cb0b7db674b56a37ebd963b1ed11901892b31b4ad238028cbc7574560934` (1 winner, 0.01 TARI) |
+| create transaction | `167db1b3645fdfb640efa3753f4ca067d9f4fec51e0c39e818e58bf7dfb17485` (accepted, 30 nov 2026, fee 0.003956 TARI) |
+| pay transaction | `41a1c23a38a3347a0a01e7eb24db4e90884d55dfadb3f0159dadf08ffb8ae846` (accepted, 30 nov 2026, fee 0.01218 TARI) |
 
 ## the rules `pay` enforces
 
