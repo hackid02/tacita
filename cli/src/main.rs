@@ -145,6 +145,8 @@ fn submit_request(account: ComponentAddress, instructions: Value, max_fee: u64) 
         "instructions": instructions,
         "fee_account": account.to_string(),
         "max_fee": max_fee,
+        // without this the wallet adds no inputs and the network can't find the account.
+        "override_inputs": true,
     })
 }
 
