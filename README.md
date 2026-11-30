@@ -24,6 +24,8 @@ tacita is a tari ootle template and command line tool for bounty and ambassador 
 | demo create transaction | `61be2c451fabea0194d8f369be494c15ef510728799d21e2637d7999b1655c00` (accepted, 30 nov 2026, fee 0.003963 TARI) |
 | demo pay transaction | `0a73a15e8d54d3fcf0532072abd21f574528524bcd5a2e4275a32b599ee3f683` (accepted, 30 nov 2026, fee 0.032175 TARI, 4 hidden outputs) |
 
+the demo round's winners file is public: [`examples/demo-round.csv`](examples/demo-round.csv). paste it into the checker on the [page](https://hackid02.github.io/tacita/#check) (or press "try a sample"), or run `tacita check --winners examples/demo-round.csv`, and you get the fingerprint the campaign locked: `d8a1751a3891b43d33000ee6f87b568e194f556ab7e71b485d200ccb9d5500ae`.
+
 ## the rules `pay` enforces
 
 1. only the campaign owner can pay (checked through the transaction signer)
