@@ -8,7 +8,7 @@ tacita is a tari ootle template and command line tool for bounty and ambassador 
 
 > named after tacita, the roman goddess of silence. the amounts are never said, the total is always proven.
 >
-> built for the tari november mvp build contest. status: template published on mainnet, and a first test round (one winner, 0.01 TARI, paid to my own address) was created and paid on mainnet on 30 nov 2026. no round with other people has been paid yet.
+> built for the tari november mvp build contest. status: template published on mainnet, and a first test round (one winner, 0.01 TARI, paid to my own address) was created and paid on mainnet on 30 nov 2026, followed by a demo round paying 4 winners (0.1 TARI in one transaction) to 4 accounts in my own wallet. no round with other people has been paid yet.
 
 ## on mainnet
 
@@ -19,6 +19,10 @@ tacita is a tari ootle template and command line tool for bounty and ambassador 
 | test round campaign | `component_a4e6cb0b7db674b56a37ebd963b1ed11901892b31b4ad238028cbc7574560934` (1 winner, 0.01 TARI) |
 | create transaction | `167db1b3645fdfb640efa3753f4ca067d9f4fec51e0c39e818e58bf7dfb17485` (accepted, 30 nov 2026, fee 0.003956 TARI) |
 | pay transaction | `41a1c23a38a3347a0a01e7eb24db4e90884d55dfadb3f0159dadf08ffb8ae846` (accepted, 30 nov 2026, fee 0.01218 TARI) |
+| demo round campaign | `component_ca69fa858edc3f0a6ba10cd090163b16ddf84e618ff290d0f851855d34ef0347` (4 winners, 0.1 TARI, all 4 are accounts in my own wallet) |
+| demo manifest root | `d8a1751a3891b43d33000ee6f87b568e194f556ab7e71b485d200ccb9d5500ae` |
+| demo create transaction | `61be2c451fabea0194d8f369be494c15ef510728799d21e2637d7999b1655c00` (accepted, 30 nov 2026, fee 0.003963 TARI) |
+| demo pay transaction | `0a73a15e8d54d3fcf0532072abd21f574528524bcd5a2e4275a32b599ee3f683` (accepted, 30 nov 2026, fee 0.032175 TARI, 4 hidden outputs) |
 
 ## the rules `pay` enforces
 
