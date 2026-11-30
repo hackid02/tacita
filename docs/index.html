@@ -97,6 +97,11 @@
   .receipt .grid { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 12px; padding-top: 12px; }
   .receipt dt { color: var(--d-soft); font-size: 11px; margin-bottom: 6px; }
   .receipt dd { margin: 0; font-size: 13px; }
+  .receipt .ids { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--d-rule); }
+  .receipt .ids dd { font-size: 12px; color: var(--d-soft); }
+  .stack { padding-bottom: 110px; }
+  .proof { margin: 14px 0 0 44px; font-size: 13px; line-height: 1.5; color: var(--soft); }
+  .proof a { color: inherit; }
   .badge { display: inline-flex; align-items: center; gap: 6px; }
   .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--yes-lt); }
   @keyframes redact { 0%, 6% { transform: scaleX(0); } 14%, 84% { transform: scaleX(1); } 92%, 100% { transform: scaleX(0); } }
@@ -261,6 +266,8 @@
     .stamp { right: -8px; top: -40px; width: 84px; height: 84px; }
     .receipt { left: 14px; right: 0; }
     .receipt .grid { grid-template-columns: 1fr 1fr; }
+    .stack { padding-bottom: 140px; }
+    .proof { margin-left: 14px; }
     .sheet { padding: 22px 18px 20px; }
     .ledger div { grid-template-columns: 1fr; gap: 2px; }
     .panel { padding: 18px; }
@@ -288,34 +295,39 @@
       <div class="cta rise" style="--d:3"><a class="btn" href="#check">check a list <span aria-hidden="true">→</span></a><a class="ghost" href="#flow">see how a round moves</a></div>
       <div class="trust rise" style="--d:4"><span>open source, mit</span><span>runs on tari ootle</span><span>your keys never leave your wallet</span></div>
     </div>
-    <div class="stack rise" style="--d:2">
-      <figure class="sheet" style="margin:0" aria-label="an example round: five winners whose amounts get hidden, then the round is sealed with a fingerprint">
-        <header><span>EXAMPLE ROUND · AMBASSADORS</span><span>05</span></header>
-        <div class="r"><span class="who">@kemi <small>otl_1cscp…dxq</small></span><span class="amt" style="--i:0"><i>1.50</i></span></div>
-        <div class="r"><span class="who">@tolu <small>otl_15gsu…9g</small></span><span class="amt" style="--i:1"><i>0.75</i></span></div>
-        <div class="r"><span class="who">@sam <small>otl_1s38t…uu</small></span><span class="amt" style="--i:2"><i>2.00</i></span></div>
-        <div class="r"><span class="who">@lina <small>otl_1x7qe…k4</small></span><span class="amt" style="--i:3"><i>0.40</i></span></div>
-        <div class="r"><span class="who">@obi <small>otl_1m2wd…ra</small></span><span class="amt" style="--i:4"><i>0.35</i></span></div>
+    <div class="rise" style="--d:2"><div class="stack">
+      <figure class="sheet" style="margin:0" aria-label="a real demo round on mainnet: four winners whose amounts get hidden, then the round is sealed with a fingerprint">
+        <header><span>DEMO ROUND · MAINNET · 30 NOV 2026</span><span>04</span></header>
+        <div class="r"><span class="who">demo winner 1 <small>otl_1z6gt…mc05</small></span><span class="amt" style="--i:0"><i>0.01</i></span></div>
+        <div class="r"><span class="who">demo winner 2 <small>otl_16rcu…erjc</small></span><span class="amt" style="--i:1"><i>0.02</i></span></div>
+        <div class="r"><span class="who">demo winner 3 <small>otl_16r07…dkz7</small></span><span class="amt" style="--i:2"><i>0.03</i></span></div>
+        <div class="r"><span class="who">demo winner 4 <small>otl_1tznp…rtp</small></span><span class="amt" style="--i:3"><i>0.04</i></span></div>
         <div class="foot">
-          <div><span>LOCKED FINGERPRINT</span><div class="fp">143c8a9cc3b5955d931a9e25c1fdf2c662cadcb91658bbe4e1c6e499c2612ba1</div></div>
-          <div style="text-align:right"><span>TOTAL</span><div class="total">5.00 TARI</div></div>
+          <div><span>LOCKED FINGERPRINT</span><div class="fp">d8a1751a3891b43d33000ee6f87b568e194f556ab7e71b485d200ccb9d5500ae</div></div>
+          <div style="text-align:right"><span>TOTAL</span><div class="total">0.10 TARI</div></div>
         </div>
         <div class="stamp" aria-hidden="true"><img src="brand/tacita-mark.svg" alt=""></div>
       </figure>
       <dl class="receipt" aria-label="what the chain records for this round">
-        <div class="top"><span>ON CHAIN · EXAMPLE</span><span class="badge">valid</span></div>
+        <div class="top"><span>ON CHAIN · TARI OOTLE MAINNET</span><span class="badge">accepted</span></div>
         <div class="grid">
-          <div><dt>outputs</dt><dd>5 hidden</dd></div>
-          <div><dt>amounts</dt><dd>hidden</dd></div>
-          <div><dt>total</dt><dd>5.00 TARI</dd></div>
-          <div><dt>paid</dt><dd>once</dd></div>
+          <div><dt>outputs</dt><dd>4 hidden</dd></div>
+          <div><dt>transactions</dt><dd>1</dd></div>
+          <div><dt>total</dt><dd>0.10 TARI</dd></div>
+          <div><dt>fee</dt><dd>0.032 TARI</dd></div>
+        </div>
+        <div class="ids">
+          <div><dt>campaign</dt><dd title="component_ca69fa858edc3f0a6ba10cd090163b16ddf84e618ff290d0f851855d34ef0347">component_ca69fa85…34ef0347</dd></div>
+          <div><dt>pay tx</dt><dd title="0a73a15e8d54d3fcf0532072abd21f574528524bcd5a2e4275a32b599ee3f683">0a73a15e…9ee3f683</dd></div>
         </div>
       </dl>
+      </div>
+      <p class="proof">a real round, not a mockup. the 4 winners are accounts in the author's own wallet, so no one else has been paid yet. full ids in the <a href="https://github.com/hackid02/tacita#on-mainnet">readme</a>. press "try a sample" below to check this list against its fingerprint.</p>
     </div>
   </section>
 
   <div class="stats">
-    <div><b>16</b><span>winners paid in a single transaction</span></div>
+    <div><b>16</b><span>winners at most, all paid in a single transaction</span></div>
     <div><b>1</b><span>fingerprint locks the list before anyone is paid</span></div>
     <div><b>7</b><span>rules the contract checks on every payout</span></div>
     <div><b>0</b><span>keys handed to tacita. your wallet signs.</span></div>
@@ -603,18 +615,21 @@ function compare() {
   else setMsg(out, "no match. this is not the list the campaign locked.", "no");
 }
 
-// example addresses, so the flow can be seen without a real round.
+// the real demo round on mainnet (campaign component_ca69fa85…34ef0347). all 4 winners are
+// accounts in the author's own wallet. its fingerprint is the one the campaign locked.
 const SAMPLE = [
-  "# sample round (example addresses)",
-  "otl_1cscp8a5rhv7j5u4kzumgn48vn5ddkg3fp9ygp6agqgc7r9e5uda7vr3hah0l40yuu0x6saz7nl0e5pgcx79atmgka5pkmmhg0fdzkvqdwtdxq,1.5",
-  "otl_15gsu83ug6f25pj6htje6zm50f4j96r6md8qfkek8mzngdus0qauc3n2k7dnwa7djklryk635t79xt8wev0pnaq6dtcrfc5s4u4rdw3cn9sq9g,0.75",
-  "otl_1s38t6hjllel0x9w9yr698mklfu2emz8cgqe48fzdx5dzjp2034d8gwec4cuxem725wz5ndhxwmq2xs94tk68zy3muggqhuyfkw2w5qggtvsuu,2",
+  "# demo round on mainnet, 30 nov 2026: 4 winners, all accounts in the author's own wallet",
+  "otl_1z6gt7ntqnru96ql9y0xvhxj6mwa76ffsxun98f0mgazugu3hmpk8fu098y4qprtj7v8nxht5q5d7pp2x0zv9rulgzgvcgu9h8prjc7g09mc05,0.01",
+  "otl_16rcur06cawqaa9954ef33papmjx2la5zp5gkrcv5dfs3xxwefpl05fjrstvkrtdfmn9k2muy9ph7plhxlsrw55thufwzzqfphl6rgegdperjc,0.02",
+  "otl_16r07xn706nrwuph4hjz2szrlq2mpyr78e8r4xa5dm86e5pe6596ys7fplskvqk8cq2p8t88nt69rwf2mn2v47seskxh2lkwwqxulvzsnydkz7,0.03",
+  "otl_1tznp9ex7hjsmvan4xygqu8e3zslg8e3ja256eahayn0rem8r5dyfsp83u2xly3d8lj9lcxrxc6cmhnyjjse4eaakmw356m4q4uddwgg236rtp,0.04",
 ].join("\n");
+const SAMPLE_ROOT = "d8a1751a3891b43d33000ee6f87b568e194f556ab7e71b485d200ccb9d5500ae";
 
 $("go").addEventListener("click", check);
 $("compare").addEventListener("click", compare);
 $("expected").addEventListener("keydown", e => { if (e.key === "Enter") compare(); });
-$("sample").addEventListener("click", () => { $("list").value = SAMPLE; check(); });
+$("sample").addEventListener("click", () => { $("list").value = SAMPLE; $("expected").value = SAMPLE_ROOT; check(); });
 $("file").addEventListener("change", async e => {
   const f = e.target.files[0]; if (!f) return;
   $("list").value = await f.text(); check();
